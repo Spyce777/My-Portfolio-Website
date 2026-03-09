@@ -16,6 +16,14 @@ export default function AdminProfileForm({ initialProfile }: { initialProfile: P
       title: formData.get("title") as string,
       about: formData.get("about") as string,
       photo: formData.get("photo") as string || initialProfile.photo,
+      email: formData.get("email") as string,
+      location: formData.get("location") as string,
+      socials: {
+        github: formData.get("github") as string || "",
+        linkedin: formData.get("linkedin") as string || "",
+        twitter: formData.get("twitter") as string || "",
+        instagram: formData.get("instagram") as string || "",
+      },
     };
 
     startTransition(async () => {
@@ -87,6 +95,75 @@ export default function AdminProfileForm({ initialProfile }: { initialProfile: P
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-white/30 transition-all resize-none leading-relaxed"
                 required
               />
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="flex flex-col gap-3">
+                <label className="text-[10px] uppercase tracking-[0.2em] text-white/30 font-bold">Email</label>
+                <input
+                  type="email"
+                  name="email"
+                  defaultValue={initialProfile.email}
+                  className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-white/30 transition-all"
+                  required
+                />
+              </div>
+              <div className="flex flex-col gap-3">
+                <label className="text-[10px] uppercase tracking-[0.2em] text-white/30 font-bold">Location</label>
+                <input
+                  type="text"
+                  name="location"
+                  defaultValue={initialProfile.location}
+                  className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-white/30 transition-all"
+                  required
+                />
+              </div>
+            </div>
+
+            <div className="space-y-4">
+              <label className="text-[10px] uppercase tracking-[0.2em] text-white/30 font-bold">Social Media Links</label>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="flex flex-col gap-2">
+                  <label className="text-xs text-white/50">GitHub</label>
+                  <input
+                    type="url"
+                    name="github"
+                    defaultValue={initialProfile.socials.github}
+                    placeholder="https://github.com/username"
+                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-white/30 transition-all"
+                  />
+                </div>
+                <div className="flex flex-col gap-2">
+                  <label className="text-xs text-white/50">LinkedIn</label>
+                  <input
+                    type="url"
+                    name="linkedin"
+                    defaultValue={initialProfile.socials.linkedin}
+                    placeholder="https://linkedin.com/in/username"
+                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-white/30 transition-all"
+                  />
+                </div>
+                <div className="flex flex-col gap-2">
+                  <label className="text-xs text-white/50">Twitter</label>
+                  <input
+                    type="url"
+                    name="twitter"
+                    defaultValue={initialProfile.socials.twitter}
+                    placeholder="https://twitter.com/username"
+                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-white/30 transition-all"
+                  />
+                </div>
+                <div className="flex flex-col gap-2">
+                  <label className="text-xs text-white/50">Instagram</label>
+                  <input
+                    type="url"
+                    name="instagram"
+                    defaultValue={initialProfile.socials.instagram}
+                    placeholder="https://instagram.com/username"
+                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-white/30 transition-all"
+                  />
+                </div>
+              </div>
             </div>
 
             <div className="flex justify-end pt-4">

@@ -8,9 +8,9 @@ import { Profile } from "@/lib/data";
 
 const navItems = [
   { name: "Projects", href: "/#projects" },
-  { name: "About", href: "/about" },
-  { name: "Vision", href: "/vision" },
-  { name: "Experience", href: "/experience" },
+  { name: "About", href: "/#about" },
+  { name: "Vision", href: "/#vision" },
+  { name: "Experience", href: "/#experience" },
   { name: "Contact", href: "/#contact" },
 ];
 
