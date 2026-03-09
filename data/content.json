@@ -1,0 +1,162 @@
+{
+  "profile": {
+    "name": "PRINCE ADI OZOR",
+    "title": "Creative Developer",
+    "about": "UX/UI expert focused on accessibility and voice-first African user experiences. I craft interfaces that are intuitive for users regardless of their tech literacy or language.",
+    "photo": "/profile.jpg"
+  },
+  "projects": [
+    {
+      "id": "1",
+      "title": "First Project",
+      "description": "A brief description of my first project.",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+      "tags": [
+        "React",
+        "Next.js",
+        "Tailwind"
+      ],
+      "featured": true,
+      "slug": "first-project"
+    },
+    {
+      "id": "2",
+      "title": "Second Project",
+      "description": "A brief description of my second project.",
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
+      "tags": [
+        "TypeScript",
+        "Node.js"
+      ],
+      "featured": false,
+      "slug": "second-project"
+    }
+  ],
+  "about": {
+    "mission": "To bridge the gap between imagination and digital reality through cutting-edge technology and artistic expression.",
+    "background": "I started my journey as a self-taught developer with a passion for design. Over the years, I've worked with various startups and creative agencies, honing my skills in both frontend and backend development.",
+    "values": "Integrity, Innovation, and Impact are the core values that guide my work. I believe in building digital solutions that are not only functional but also meaningful.",
+    "outsideWork": "When I'm not coding, you can find me exploring nature, reading about philosophy, or experimenting with digital art.",
+    "services": [
+      {
+        "title": "Web Development",
+        "description": "Building responsive and scalable web applications with the latest technologies.",
+        "tags": [
+          "React",
+          "Next.js",
+          "Node.js"
+        ],
+        "details": "Focusing on performance, SEO, and custom solutions."
+      },
+      {
+        "title": "UI/UX Design",
+        "description": "Designing intuitive and aesthetically pleasing user interfaces with a focus on UX.",
+        "tags": [
+          "Figma",
+          "Sketch",
+          "Framer"
+        ],
+        "details": "Approaching design with user research and rapid prototyping."
+      }
+    ],
+    "process": [
+      {
+        "title": "Discovery",
+        "description": "Understanding your goals and target audience through research."
+      },
+      {
+        "title": "Strategy",
+        "description": "Developing a roadmap for your project's success."
+      },
+      {
+        "title": "Execution",
+        "description": "Turning ideas into high-quality digital products."
+      }
+    ],
+    "cta": "Ready to start a project? Let's build something amazing together."
+  },
+  "experience": {
+    "items": [
+      {
+        "role": "Senior Full Stack Developer",
+        "company": "TechNova Solutions",
+        "duration": "2022 - Present",
+        "location": "Berlin, Germany",
+        "description": "Leading the development of complex web applications using Next.js, Node.js, and Three.js.",
+        "achievements": [
+          "Improved performance by 40%",
+          "Led a team of 5 developers",
+          "Successfully launched a new product line"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Computer Science",
+        "school": "Global Tech University",
+        "year": "2025",
+        "details": "Focused on software engineering and human-computer interaction."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Solutions Architect",
+        "issuer": "Amazon",
+        "year": "2023"
+      }
+    ],
+    "cta": "Let's build the future together. Reach out for collaborations."
+  },
+  "vision": {
+    "hero": {
+      "title": "OUR VISION",
+      "subtitle": "Defining the future of digital interaction through innovation, creativity, and technical excellence."
+    },
+    "pillars": [
+      {
+        "title": "Mission Statement",
+        "description": "To bridge the gap between imagination and digital reality through cutting-edge technology and artistic expression."
+      },
+      {
+        "title": "Long-term Vision",
+        "description": "To become a global leader in immersive digital experiences, setting the standard for how humans interact with the web."
+      },
+      {
+        "title": "Innovation Goals",
+        "description": "Pushing the boundaries of WebGL, AI integration, and spatial computing to create the next generation of digital interfaces."
+      }
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 01",
+        "title": "Immersive Foundations",
+        "desc": "Expanding our 3D library and spatial design systems to support next-gen AR/VR experiences."
+      },
+      {
+        "phase": "Phase 02",
+        "title": "AI-Driven Personalization",
+        "desc": "Integrating adaptive AI models to create truly personalized digital journeys for every user."
+      },
+      {
+        "phase": "Phase 03",
+        "title": "Global Impact",
+        "desc": "Scaling our infrastructure to support large-scale community initiatives and open-source contributions."
+      }
+    ],
+    "values": [
+      {
+        "title": "Integrity",
+        "description": "Building trust through transparency and ethical design practices."
+      },
+      {
+        "title": "Sustainability",
+        "description": "Creating efficient, long-lasting digital solutions that minimize carbon footprint."
+      },
+      {
+        "title": "Adaptability",
+        "description": "Embracing change and evolving with the rapidly shifting tech landscape."
+      }
+    ],
+    "cta": "Ready to build the future? Join the journey today."
+  }
+}
